@@ -1,10 +1,23 @@
-**I build weekly reports, SLA trackers, and ticket triage tools for bilingual support teams (EN/ES).**
+**I build tools for bilingual support teams (EN/ES): help-center answers, SLA alerts, ticket triage, QA and weekly reports.**
 
 ## Bilingual support demos
 
-- **[Ticket Analytics](https://github.com/RawBud11/bilingual-ticket-analytics)** turns a helpdesk CSV into a weekly report on volume, response times, and backlog by language.
-- **[SLA Tracker](https://github.com/RawBud11/bilingual-sla-tracker)** flags Google Sheets tickets nearing their response deadline and generates an EN/ES digest.
+Each one has tests and a local demo on synthetic data, in English and Spanish.
+
+**Answering customers**
+- **[FAQ Chatbot](https://github.com/RawBud11/bilingual-faq-chatbot)** answers common questions from your help center, refuses questions about a customer's own account, and hands off to a person with a summary.
+- **[Reply Assistant](https://github.com/RawBud11/bilingual-reply-assistant)** drafts replies from your help center with the source articles cited. A person reviews every draft before it's sent.
+- **[Translation Gap Checker](https://github.com/RawBud11/bilingual-translation-gap-checker)** lists the English help articles whose Spanish version is missing, out of date or still in English.
+
+**Keeping tickets from slipping**
+- **[SLA Tracker](https://github.com/RawBud11/bilingual-sla-tracker)** flags Google Sheets tickets nearing their response deadline and emails each agent a digest in their language.
+- **[Helpdesk Sync](https://github.com/RawBud11/bilingual-helpdesk-sync)** sends urgent tickets to Slack in minutes and logs every ticket in a Google Sheet.
 - **[Ticket Triage](https://github.com/RawBud11/bilingual-ticket-triage)** suggests a queue and urgency for each ticket and flags uncertain cases for human review.
+
+**Reports, QA and follow-up**
+- **[Ticket Analytics](https://github.com/RawBud11/bilingual-ticket-analytics)** turns a helpdesk CSV into a weekly report on volume, response times, and backlog by language.
+- **[Call QA Scorer](https://github.com/RawBud11/bilingual-call-qa-scorer)** suggests a score for every support call, with quoted evidence for each rubric item. A person makes every final decision.
+- **[Lead Follow-up](https://github.com/RawBud11/bilingual-lead-followup)** prepares follow-up and reminder email drafts from a Google Sheet of sales leads, for a person to review and send.
 
 <p align="center">
   <img src="assets/banner.svg" alt="Camilo Jaime. Three years answering the calls. Now I build what prevents them." width="100%">
@@ -26,9 +39,8 @@ I also study computer science at Universidad Nacional de Colombia. So I started 
 
 **Websites that load fast and say one thing clearly.** Next.js and TypeScript, built so you can change the text yourself.
 
-## What I'm working on
+## Outside support
 
-- **[AnswerDesk](https://github.com/RawBud11/answerdesk)** is the support assistant described above, built in the open. It is early: the foundation is in place and the chat is next. I'm publishing how often it gets answers right, in both languages, because "trust me, it works" isn't good enough for something that talks to your customers.
 - **[A neural network that solves a physics problem backwards](https://github.com/RawBud11/pinn-1d-diffusion-inverse)**. Given noisy measurements, it works out the hidden property of the material that produced them, to within 0.17%. Nothing to do with customer support, but it shows how I work: measure it, then show the measurement.
 
 ## What it's like to work with me
