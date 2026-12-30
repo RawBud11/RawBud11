@@ -8,6 +8,8 @@ Each one has tests and a local demo on synthetic data, in English and Spanish.
 - **[FAQ Chatbot](https://github.com/RawBud11/bilingual-faq-chatbot)** answers common questions from your help center, refuses questions about a customer's own account, and hands off to a person with a summary.
 - **[Reply Assistant](https://github.com/RawBud11/bilingual-reply-assistant)** drafts replies from your help center with the source articles cited. A person reviews every draft before it's sent.
 - **[Translation Gap Checker](https://github.com/RawBud11/bilingual-translation-gap-checker)** lists the English help articles whose Spanish version is missing, out of date or still in English.
+- **[WhatsApp Support Bot](https://github.com/RawBud11/bilingual-whatsapp-support-bot)** answers common questions on WhatsApp, sends urgent and account-specific cases to a person, and hides card numbers before anything is saved.
+- **[Help Center and Macro Library](https://github.com/RawBud11/bilingual-help-center)** comes with checks that catch a reply asking for a CVV or promising a dispute outcome before any customer sees it.
 
 **Keeping tickets from slipping**
 - **[SLA Tracker](https://github.com/RawBud11/bilingual-sla-tracker)** flags Google Sheets tickets nearing their response deadline and emails each agent a digest in their language.
@@ -18,6 +20,11 @@ Each one has tests and a local demo on synthetic data, in English and Spanish.
 - **[Ticket Analytics](https://github.com/RawBud11/bilingual-ticket-analytics)** turns a helpdesk CSV into a weekly report on volume, response times, and backlog by language.
 - **[Call QA Scorer](https://github.com/RawBud11/bilingual-call-qa-scorer)** suggests a score for every support call, with quoted evidence for each rubric item. A person makes every final decision.
 - **[Lead Follow-up](https://github.com/RawBud11/bilingual-lead-followup)** prepares follow-up and reminder email drafts from a Google Sheet of sales leads, for a person to review and send.
+
+**Connecting your tools**
+- **[Support MCP Server](https://github.com/RawBud11/bilingual-support-mcp-server)** lets agents ask Claude about tickets, customers and help articles, without giving the AI card numbers or any tool that could reply, close or refund.
+- **[Zendesk Macro Deployer](https://github.com/RawBud11/bilingual-zendesk-macro-deployer)** deploys an English and Spanish macro library and urgent-ticket routing to Zendesk, with a dry-run plan before anything changes.
+- **[Intake Workflow in n8n](https://github.com/RawBud11/bilingual-support-intake-n8n)** turns contact-form messages into helpdesk tickets, hides card numbers first, and flags urgent cases for a person.
 
 <p align="center">
   <img src="assets/banner.svg" alt="Camilo Jaime. Three years answering the calls. Now I build what prevents them." width="100%">
